@@ -3,13 +3,13 @@ plugins {
     id 'idea'
     id 'checkstyle'
     id 'pmd'
-    id 'org.jetbrains.intellij.platform' version '2.19.0'
+    id 'org.jetbrains.intellij.platform' version '2.20.1'
 }
 
 ext {
-    checkstyleVersion = '14.4.0'
+    checkstyleVersion = '14.5.0'
 
-    pmdVersion = '7.29.0'
+    pmdVersion = '7.30.0'
 }
 
 def properties(String key) {
